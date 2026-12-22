@@ -20,12 +20,12 @@ nav:
 <div style="display: flex; justify-content: center; flex-wrap: wrap;">
 
   <div class="portrait">
-    <span class="portrait-name">Sarah Jeong</span>
+    <span class="portrait-name">Juhyun Lee</span>
     <span class="portrait-affiliation">Chung-Ang University</span>
   </div>
 
   <div class="portrait">
-    <span class="portrait-name">Juhyun Lee</span>
+    <span class="portrait-name">Sarah Jeong</span>
     <span class="portrait-affiliation">Chung-Ang University</span>
   </div>
 
