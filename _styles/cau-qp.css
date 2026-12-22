@@ -1,6 +1,6 @@
-/* CAU QP Lab | Interior pages
+/* CAU QP Lab | Interior pages and shared footer
    Save as _styles/cau-qp.css. Plain CSS with no front matter.
-   The home page keeps the styles in its own index.md. */
+   The home page keeps its other styles in index.md. */
 :root {
   --lab-paper: #f8f9fc;
   --lab-text: #10294c;
@@ -300,6 +300,13 @@ header:not([data-big]) ~ footer.background {
   padding-block: 30px;
   box-shadow: none;
 }
+
+/* Match the body font only on the copyright line and its template link. */
+footer.background > :is(div, p):has(> a[href*="/lab-website-template"]),
+footer.background > :is(div, p) > a[href*="/lab-website-template"] {
+  font-family: var(--lab-sans);
+}
+
 @media (max-width: 860px) {
   header.background:not([data-big]) { flex-direction: column; gap: 12px; padding-block: 18px 10px; }
   header.background:not([data-big]) nav { gap: 4px 18px; width: 100%; }
@@ -315,13 +322,4 @@ header:not([data-big]) ~ footer.background {
   header:not([data-big]) ~ main .citation-text { padding: 20px 0; }
   header:not([data-big]) ~ main .citation-details { font-size: 13px; }
   header:not([data-big]) ~ main .float { margin-bottom: 28px !important; }
-}
-
-/* Footer typography */
-footer.background > div:last-of-type,
-footer.background > div:last-of-type a {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-weight: 400;
-  letter-spacing: 0.3px;
 }
