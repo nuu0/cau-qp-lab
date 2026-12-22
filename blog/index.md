@@ -1,21 +1,24 @@
 ---
-title: Blog
+title: News
 nav:
   order: 4
-  tooltip: Musings and miscellany
+  tooltip: Lab News and Updates
 ---
 
-# {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
+# {% include icon.html icon="fa-solid fa-newspaper" %}News
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Stay up to date with our latest publications, conference presentations, and lab activities.
 
 {% include section.html %}
 
-{% include search-box.html %}
+## Latest News
 
-{% include tags.html tags=site.tags %}
+{% for post in site.posts %}
+{% unless post.url contains '/example-post-' %}
 
-{% include search-info.html %}
+### [{{ post.title }}]({{ post.url | relative_url }})
 
-{% include list.html data="posts" component="post-excerpt" %}
+{{ post.date | date: "%B %d, %Y" }}
+
+{% endunless %}
+{% endfor %}
