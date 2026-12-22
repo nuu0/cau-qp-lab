@@ -1,17 +1,11 @@
 ---
-title: Research
+title: Publications
 nav:
   order: 1
-  tooltip: Research and Publication
+  tooltip: Publications and Research Outputs
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
-
-Our research focuses on quantitative psychology, psychological measurement, and statistical methods for psychological research.
-
-{% include section.html %}
-
-## Publications
+# {% include icon.html icon="fa-solid fa-book-open" %}Publications
 
 {% include search-box.html %}
 
