@@ -138,6 +138,17 @@ def main(entry):
         # copy fields from entry to source
         source.update(entry)
 
+        # UGA dissertation (2022). The ORCID summary has no citable ID
+        # or author list. Fill this record in place to avoid duplicates.
+        if (
+            source.get("orcid") == "0000-0002-4116-9908"
+            and not source.get("id")
+            and not source.get("authors")
+            and " ".join((source.get("title") or "").split()).casefold()
+            == "investigating reliabilities for multi-level data with missing values"
+        ):
+            source["authors"] = ["Minju Hong"]
+
         # add source to list
         sources.append(source)
 
