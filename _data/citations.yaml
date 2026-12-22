@@ -249,14 +249,6 @@
   orcid: 0000-0002-4116-9908
   plugin: orcid.py
   file: orcid.yaml
-- title: Investigating Reliabilities for Multi-Level Data with Missing Values
-  date: '2022-07-27'
-  link: https://esploro.libs.uga.edu/esploro/outputs/doctoral/INVESTIGATING-RELIABILITIES-FOR-MULTI-LEVEL-DATA-WITH/9949450529402959?institution=01GALI_UGA
-  orcid: 0000-0002-4116-9908
-  authors:
-  - Minju Hong
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1007/978-3-031-04572-1_3
   title: Comparison of Estimation Algorithms for Latent Dirichlet Allocation
   authors:
