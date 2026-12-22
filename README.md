@@ -5,6 +5,6 @@
 
   # nuu0's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[nuu0.github.io/cau-qp-lab](https://nuu0.github.io/cau-qp-lab)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
