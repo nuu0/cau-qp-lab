@@ -316,3 +316,12 @@ header:not([data-big]) ~ footer.background {
   header:not([data-big]) ~ main .citation-details { font-size: 13px; }
   header:not([data-big]) ~ main .float { margin-bottom: 28px !important; }
 }
+
+/* Footer typography */
+footer.background > div:last-of-type,
+footer.background > div:last-of-type a {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
