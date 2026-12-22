@@ -4,6 +4,27 @@ from util import *
 from manubot.cite.handlers import prefix_to_handler as manubot_citable
 
 
+# Set to True to show the 2022 UGA dissertation in Publications again.
+SHOW_DISSERTATION = False
+
+
+def _is_uga_dissertation(source, work):
+    if source.get("orcid") != "0000-0002-4116-9908":
+        return False
+
+    # Prefer the specific UGA record, even if ORCID later supplies a DOI.
+    for summary in get_safe(work, "work-summary", []):
+        url = get_safe(summary, "url.value", "") or ""
+        if url.split("?", 1)[0].rstrip("/").endswith("/9949450529402959"):
+            return True
+
+    # A journal article with its own ID can have the same title.
+    title = " ".join((source.get("title") or "").split()).casefold()
+    return not source.get("id") and title == (
+        "investigating reliabilities for multi-level data with missing values"
+    )
+
+
 def main(entry):
     """
     receives single list entry from orcid data file
@@ -138,16 +159,11 @@ def main(entry):
         # copy fields from entry to source
         source.update(entry)
 
-        # UGA dissertation (2022). The ORCID summary has no citable ID
-        # or author list. Fill this record in place to avoid duplicates.
-        if (
-            source.get("orcid") == "0000-0002-4116-9908"
-            and not source.get("id")
-            and not source.get("authors")
-            and " ".join((source.get("title") or "").split()).casefold()
-            == "investigating reliabilities for multi-level data with missing values"
-        ):
-            source["authors"] = ["Minju Hong"]
+        if _is_uga_dissertation(source, work):
+            if not SHOW_DISSERTATION:
+                continue
+            if not source.get("id") and not source.get("authors"):
+                source["authors"] = ["Minju Hong"]
 
         # add source to list
         sources.append(source)
