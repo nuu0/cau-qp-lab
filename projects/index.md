@@ -1,27 +1,47 @@
 ---
-title: Projects
+title: Research
 nav:
   order: 2
-  tooltip: Software, datasets, and more
+  tooltip: Research Areas
 ---
 
-# {% include icon.html icon="fa-solid fa-wrench" %}Projects
+# {% include icon.html icon="fa-solid fa-chart-line" %}Research
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-{% include tags.html tags="publication, resource, website" %}
-
-{% include search-info.html %}
+The CAU Quantitative Psychology Laboratory explores
+statistical and computational methods for understanding
+psychological and educational phenomena.
 
 {% include section.html %}
 
-## Featured
+## Psychometrics and Measurement
 
-{% include list.html component="card" data="projects" filter="group == 'featured'" %}
+- Test reliability and validity
+- Multilevel measurement
+- Missing data analysis
+- Psychological and educational assessment
 
 {% include section.html %}
 
-## More
+## Structural Equation Modeling and Longitudinal Analysis
 
-{% include list.html component="card" data="projects" filter="!group" style="small" %}
+- Structural equation modeling (SEM)
+- Latent growth modeling (LGM)
+- Structural equation model trees (SEMtree)
+- Individual differences in developmental trajectories
+
+{% include section.html %}
+
+## Machine Learning and Computational Methods
+
+- Tree-based methods
+- Random forests
+- Predictive modeling
+- Topic modeling and text analysis
+
+{% include section.html %}
+
+## Meta-Analysis
+
+- Research synthesis
+- Effect size estimation
+- Heterogeneity across studies
