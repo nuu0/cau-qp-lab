@@ -1,0 +1,318 @@
+/* CAU QP Lab | Interior pages
+   Save as _styles/cau-qp.css. Plain CSS with no front matter.
+   The home page keeps the styles in its own index.md. */
+:root {
+  --lab-paper: #f8f9fc;
+  --lab-text: #10294c;
+  --lab-muted: #40536b;
+  --lab-blue: #1758c4;
+  --lab-line: #d1ddec;
+  --lab-field: #fff;
+  --lab-tint: #edf3fc;
+  --lab-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --lab-serif: Georgia, "Times New Roman", serif;
+  --lab-side: max(6vw, calc((100% - 1160px) / 2));
+}
+html[data-dark="true"], body[data-dark="true"] {
+  --lab-paper: #0e1c31;
+  --lab-text: #f0f4ff;
+  --lab-muted: #c7d3e6;
+  --lab-blue: #91bbff;
+  --lab-line: #324866;
+  --lab-field: #152944;
+  --lab-tint: #172e50;
+}
+
+/* Match the logo and navigation on the home page. */
+header.background:not([data-big]) {
+  position: relative !important;
+  top: auto;
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 23px var(--lab-side);
+  border-bottom: 1px solid var(--lab-line);
+  background: var(--lab-paper);
+  color: var(--lab-text);
+  box-shadow: none;
+}
+header.background:not([data-big])::before,
+header:not([data-big]) ~ footer.background::before {
+  content: none;
+  display: none;
+}
+header:not([data-big]) a.home {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  gap: 13px;
+  color: var(--lab-text);
+  text-decoration: none;
+}
+header:not([data-big]) .home .logo {
+  display: block;
+  width: 46px;
+  height: 46px;
+  background: center / contain no-repeat url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNTAgNTAiPjxyZWN0IHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgcng9IjEyIiBmaWxsPSIjMTU0ZWFjIi8+PGcgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNiI+PHBhdGggZD0iTTcgMzRDMjAgMzQgMTcgMTIgMjYgMTJTMzIgMzQgNDQgMzQiIHN0cm9rZT0iI2ZmZiIvPjxwYXRoIGQ9Ik03IDM0QzE3IDM0IDE2IDIyIDIzIDIyUzMwIDM0IDQzIDM0IiBzdHJva2U9IiM4M2Q5ZmEiLz48L2c+PGNpcmNsZSByPSIzIiBjeD0iMzgiIGN5PSIxMiIgZmlsbD0iIzk1ZTZmYSIvPjwvc3ZnPg==");
+}
+header:not([data-big]) .home .logo > * { display: none; }
+header:not([data-big]) .home .title-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  font: 400 13px/1.15 var(--lab-sans);
+}
+header:not([data-big]) .home .title { font-size: 22px; font-weight: 700; letter-spacing: -.04em; }
+header:not([data-big]) .home .subtitle {
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 1;
+  color: var(--lab-muted);
+}
+/* Keep all five menu links visible on narrow screens, as on the home page. */
+header.background:not([data-big]) .nav-toggle { display: none !important; }
+header.background:not([data-big]) nav {
+  display: flex !important;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 2.2vw, 34px);
+}
+header.background:not([data-big]) nav a {
+  color: var(--lab-text);
+  text-transform: none;
+  font: 500 15px/1.5 var(--lab-sans);
+  padding: 6px 0;
+  text-decoration: none;
+  letter-spacing: normal;
+}
+header.background:not([data-big]) nav a:hover,
+body:has(main section#publications) header nav a[href$="/research/"],
+body:has(main section#research) header nav a[href$="/projects/"],
+body:has(main section#team, main .float .portrait) header nav a[href$="/team/"],
+body:has(main section#news) header nav a[href$="/blog/"],
+body:has(main section#contact) header nav a[href$="/contact/"] {
+  color: var(--lab-blue);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+header:not([data-big]) a:focus-visible,
+header:not([data-big]) ~ main :is(a, button, input):focus-visible {
+  outline: 3px solid var(--lab-blue);
+  outline-offset: 4px;
+}
+
+/* Page titles, typography, and sections */
+header:not([data-big]) ~ main {
+  --heading: var(--lab-sans);
+  --body: var(--lab-sans);
+  --primary: var(--lab-blue);
+  --text: var(--lab-text);
+  --light-gray: var(--lab-line);
+  background: var(--lab-paper);
+  color: var(--lab-text);
+  font: 400 16px/1.65 var(--lab-sans);
+}
+header:not([data-big]) ~ main > section.background {
+  background-color: var(--lab-paper);
+  color: var(--lab-text);
+  padding: clamp(30px, 3.3vw, 46px) var(--lab-side);
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+header:not([data-big]) ~ main > section.background:first-of-type {
+  padding-top: clamp(44px, 5.1vw, 74px);
+}
+header:not([data-big]) ~ main > section.background + section.background {
+  border-top: 1px solid var(--lab-line);
+}
+header:not([data-big]) ~ main :is(h1, h2) {
+  color: var(--lab-text);
+  text-transform: none;
+  font-family: var(--lab-serif);
+  text-align: left;
+  font-weight: 400;
+  border: none;
+  padding: 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+header:not([data-big]) ~ main h1 {
+  margin: 0 0 25px;
+  font-size: clamp(40px, 5.2vw, 68px);
+  line-height: 1.08;
+  letter-spacing: -.048em;
+}
+header:not([data-big]) ~ main h1::before {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin: 0 0 18px;
+  background: var(--lab-blue);
+}
+header:not([data-big]) ~ main h1 > i.icon { display: none; }
+header:not([data-big]) ~ main h1:only-child { margin-bottom: 0; }
+header:not([data-big]) ~ main h2 {
+  margin: 34px 0 14px;
+  font-size: clamp(26px, 2.45vw, 34px);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+}
+header:not([data-big]) ~ main :is(h2:first-child, .float + h2) { margin-top: 0; }
+header:not([data-big]) ~ main h3 {
+  font: 600 20px/1.4 var(--lab-sans);
+  letter-spacing: -.01em;
+  color: var(--lab-blue);
+}
+header:not([data-big]) ~ main :is(p, li) {
+  color: var(--lab-muted);
+  line-height: 1.75;
+  text-align: left;
+}
+header:not([data-big]) ~ main p { max-width: 76ch; margin: 12px 0; }
+header:not([data-big]) ~ main p strong { color: var(--lab-text); }
+header:not([data-big]) ~ main ul { margin-block: 12px 0; padding-left: 1.15em; }
+header:not([data-big]) ~ main li { margin: 4px 0; }
+header:not([data-big]) ~ main li::marker { color: var(--lab-blue); }
+header:not([data-big]) ~ main a:not(.anchor) { text-underline-offset: 4px; }
+header:not([data-big]) ~ main section > :last-child { margin-bottom: 0; }
+
+/* Publications: retain search and real images, omit empty thumbnails only. */
+main #publications .search-box { max-width: 620px; height: 48px; margin: 32px 0 22px; }
+main #publications .search-input {
+  background-color: var(--lab-field);
+  border: 1px solid var(--lab-line);
+  padding-left: 16px;
+  padding-right: 50px;
+  color: var(--lab-text);
+  font: 400 16px/1.5 var(--lab-sans);
+  border-radius: 6px;
+  box-shadow: none;
+}
+main #publications .search-input::placeholder { color: var(--lab-muted); opacity: .9; }
+main #publications .search-box button { color: var(--lab-blue); }
+main #publications h3 {
+  font: 400 32px/1.2 var(--lab-serif);
+  margin: 42px 0 8px;
+  color: var(--lab-blue);
+}
+header:not([data-big]) ~ main .citation {
+  background: none;
+  margin: 0;
+  border-top: 1px solid var(--lab-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+header:not([data-big]) ~ main .citation-image:has(img[src$="/fallback.svg"]) { display: none; }
+header:not([data-big]) ~ main .citation-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 24px 0;
+  gap: 8px;
+  color: var(--lab-muted);
+  font: 400 15px/1.55 var(--lab-sans);
+  overflow-wrap: anywhere;
+}
+header:not([data-big]) ~ main .citation-image:not(:has(img[src$="/fallback.svg"])) { margin: 20px 24px 20px 0; }
+header:not([data-big]) ~ main .citation-title {
+  font: 600 clamp(17px, 1.4vw, 20px)/1.45 var(--lab-sans);
+  color: var(--lab-text);
+  text-decoration: none;
+  max-width: 88ch;
+}
+header:not([data-big]) ~ main .citation-title:hover { text-decoration: underline; color: var(--lab-blue); }
+header:not([data-big]) ~ main .citation-details { font-size: 14px; color: var(--lab-muted); }
+header:not([data-big]) ~ main .citation-publisher { font-style: italic; text-transform: none; }
+
+/* Areas of research: place each title beside its list on large displays. */
+@media (min-width: 861px) {
+  main > section#research ~ section.background:has(> h2 + ul) {
+    display: grid;
+    grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+    align-items: start;
+    gap: 8%;
+  }
+  main > section#research ~ section.background > ul { margin-top: 0; }
+}
+
+/* Team and faculty: keep the real link, replace only the demo flask. */
+main :is(#principal-investigator, #masters-students) .portrait {
+  margin: 8px 0 0;
+  padding: 14px 0;
+  width: auto;
+  min-width: min(225px, 100%);
+  max-width: 100%;
+  gap: 4px;
+  text-align: left;
+  align-items: flex-start;
+  color: var(--lab-text);
+}
+main #masters-students > div {
+  justify-content: flex-start !important;
+  gap: 14px clamp(30px, 7vw, 100px);
+}
+main #principal-investigator .portrait-description { display: none; }
+header:not([data-big]) ~ main .portrait .portrait-name {
+  color: var(--lab-text);
+  font: 600 19px/1.45 var(--lab-sans);
+}
+header:not([data-big]) ~ main .portrait-affiliation,
+header:not([data-big]) ~ main .portrait-description {
+  color: var(--lab-muted);
+  font: 400 15px/1.6 var(--lab-sans);
+}
+header:not([data-big]) ~ main a.portrait[href]:hover .portrait-name {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--lab-blue);
+}
+header:not([data-big]) ~ main a.portrait:has(img[src$="/images/photo.jpg"]) > :is(.portrait-image, i.icon) { display: none; }
+header:not([data-big]) ~ main .float .portrait { gap: 4px; }
+header:not([data-big]) ~ main .float { background: var(--lab-tint); border-radius: 8px; padding: 14px 18px 24px; text-align: center; }
+header:not([data-big]) ~ main .float .button { color: var(--lab-blue); }
+main #principal-investigator a.portrait[href] .portrait-name::after {
+  content: " →";
+  font-weight: 400;
+  color: var(--lab-blue);
+}
+main #principal-investigator img.portrait-image { max-width: 175px; }
+main #contact-information strong {
+  display: inline-block;
+  color: var(--lab-blue);
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+main #contact-information p { margin: 0; }
+main #contact-information { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px 42px; }
+main #contact-information > h2 { grid-column: 1/-1; margin: 0; }
+main #location > p:last-child > a { font-weight: 600; }
+header:not([data-big]) ~ footer.background {
+  background: #10294c;
+  color: #fff;
+  padding-block: 30px;
+  box-shadow: none;
+}
+@media (max-width: 860px) {
+  header.background:not([data-big]) { flex-direction: column; gap: 12px; padding-block: 18px 10px; }
+  header.background:not([data-big]) nav { gap: 4px 18px; width: 100%; }
+  header.background:not([data-big]) nav a { font-size: 14px; }
+}
+@media (max-width: 710px) {
+  header:not([data-big]) .home .title { font-size: 19px; }
+  header:not([data-big]) .home .logo { width: 39px; height: 39px; }
+  header.background:not([data-big]) nav { gap: 2px 3.4vw; }
+  header.background:not([data-big]) nav a { font-size: clamp(12px, 3.45vw, 14px); }
+  main #contact-information { grid-template-columns: minmax(0,1fr); }
+  header:not([data-big]) ~ main h1 { margin-bottom: 20px; }
+  header:not([data-big]) ~ main .citation-text { padding: 20px 0; }
+  header:not([data-big]) ~ main .citation-details { font-size: 13px; }
+  header:not([data-big]) ~ main .float { margin-bottom: 28px !important; }
+}
