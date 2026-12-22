@@ -8,12 +8,8 @@ proofer: false
 
 # site social media and other links
 links:
-  email: contact@nuu0.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
-  github: nuu0
-  twitter: nuu0
-  youtube: nuu0
+  email: minjuh1215@cau.ac.kr
+  orcid: 0000-0002-4116-9908
 
 ### jekyll settings
 
