@@ -2,76 +2,39 @@
 title: Contact
 nav:
   order: 5
-  tooltip: Email, address, and location
+  tooltip: Contact Information
 ---
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+## Quantitative Psychology Laboratory
 
-{%
-  include button.html
-  type="email"
-  text="jane@smith.com"
-  link="jane@smith.com"
-%}
-{%
-  include button.html
-  type="phone"
-  text="(555) 867-5309"
-  link="+1-555-867-5309"
-%}
-{%
-  include button.html
-  type="address"
-  tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
-%}
+Department of Psychology  
+Chung-Ang University  
+Seoul, South Korea
 
 {% include section.html %}
 
-{% capture col1 %}
+## Contact Information
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+**Principal Investigator**  
+Minju Hong, Ph.D.
 
-{% endcapture %}
+**Email**  
+[minjuh1215@cau.ac.kr](mailto:minjuh1215@cau.ac.kr)
 
-{% capture col2 %}
+**Phone**  
++82-2-820-5159
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+**Office**  
+Room 401, Building 305  
+Chung-Ang University
 
-{% endcapture %}
+{% include section.html %}
 
-{% include cols.html col1=col1 col2=col2 %}
+## Location
 
-{% include section.html dark=true %}
+84 Heukseok-ro, Dongjak-gu  
+Seoul 06974, Republic of Korea
 
-{% capture col1 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col2 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col3 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 col3=col3 %}
+[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Chung-Ang+University+Seoul)
