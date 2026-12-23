@@ -11,7 +11,7 @@
     background: center / contain no-repeat url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48cmVjdCB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxMiIgZmlsbD0iIzE1NGVhYyIvPjxjaXJjbGUgcj0iMyIgY3g9IjM4IiBjeT0iMTIiIGZpbGw9IiM5NWU2ZmEiLz48L3N2Zz4=");
   }
 
-  /* Both ends of each path sit on y=34 in a 50-unit square. */
+  /* The bells stay upright. Scale gently around the shared baseline at y=34/50. */
   header.background a.home .logo::before,
   header.background a.home .logo::after {
     content: "";
@@ -27,86 +27,86 @@
   }
 
   header.background a.home .logo::before {
-    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48cGF0aCBkPSJNNyAzNEMxOC45IDM0IDE4LjIgMTIgMjUgMTJTMzEuMSAzNCA0MyAzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+");
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InRhaWwiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzgzZDlmYSIvPjxzdG9wIG9mZnNldD0iMC4xMTg2IiBzdG9wLWNvbG9yPSIjODNkOWZhIi8+PHN0b3Agb2Zmc2V0PSIwLjE3NTciIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjAuODI0MyIgc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMC44ODE0IiBzdG9wLWNvbG9yPSIjODNkOWZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjODNkOWZhIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZD0iTTcuNSAzNEgxMC40NUMxMS4yNiAzNCAxMi4wNyAzMy42OSAxMi44OCAzMy4yMkMxMy42OCAzMi43NiAxNC40OSAzMi4wMSAxNS4zIDMwLjc4QzE2LjExIDI5LjU1IDE2LjkyIDI3LjgyIDE3LjczIDI1Ljc0QzE4LjUzIDIzLjY2IDE5LjM0IDIxLjI0IDIwLjE1IDE5LjA1QzIwLjk2IDE2Ljg3IDIxLjc3IDE0Ljk2IDIyLjU3IDEzLjc4QzIzLjM4IDEyLjYgMjQuMTkgMTIuMiAyNSAxMi4yQzI1LjgxIDEyLjIgMjYuNjIgMTIuNiAyNy40MyAxMy43OEMyOC4yMyAxNC45NiAyOS4wNCAxNi44NyAyOS44NSAxOS4wNUMzMC42NiAyMS4yNCAzMS40NyAyMy42NiAzMi4yOCAyNS43NEMzMy4wOCAyNy44MiAzMy44OSAyOS41NSAzNC43IDMwLjc4QzM1LjUxIDMyLjAxIDM2LjMyIDMyLjc2IDM3LjEzIDMzLjIyQzM3LjkzIDMzLjY5IDM4Ljc0IDM0IDM5LjU1IDM0SDQyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCN0YWlsKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==");
     animation: qp-swell-white 1.8s linear -0.5s infinite;
   }
 
   header.background a.home .logo::after {
-    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48cGF0aCBkPSJNNyAzNEMxNi45NSAzNCAxNi45NSAxOC42NSAyNSAxOC42NVMzMy4wNSAzNCA0MyAzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNkOWZhIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+");
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48cGF0aCBkPSJNNy41IDM0SDEwLjg1QzExLjY0IDM0IDEyLjQyIDMzLjI5IDEzLjIxIDMyLjY2QzEzLjk5IDMyLjAyIDE0Ljc4IDMxLjE3IDE1LjU3IDMwLjExQzE2LjM1IDI5LjA1IDE3LjE0IDI3Ljc5IDE3LjkzIDI2LjVDMTguNzEgMjUuMiAxOS41IDIzLjg5IDIwLjI4IDIyLjhDMjEuMDcgMjEuNyAyMS44NiAyMC44MyAyMi42NCAyMC4zQzIzLjQzIDE5Ljc3IDI0LjIxIDE5LjYgMjUgMTkuNkMyNS43OSAxOS42IDI2LjU3IDE5Ljc3IDI3LjM2IDIwLjNDMjguMTQgMjAuODMgMjguOTMgMjEuNyAyOS43MiAyMi44QzMwLjUgMjMuODkgMzEuMjkgMjUuMiAzMi4wOCAyNi41QzMyLjg2IDI3Ljc5IDMzLjY1IDI5LjA1IDM0LjQzIDMwLjExQzM1LjIyIDMxLjE3IDM2LjAxIDMyLjAyIDM2Ljc5IDMyLjY2QzM3LjU4IDMzLjI5IDM4LjM2IDM0IDM5LjE1IDM0SDQyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzgzZDlmYSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==");
     animation: qp-swell-cyan 1.8s linear infinite;
   }
 }
 
 @keyframes qp-swell-white {
-  0% { transform: scaleY(1.1241) skewX(0deg); }
-  3.125% { transform: scaleY(1.13586) skewX(-3.1218deg); }
-  6.25% { transform: scaleY(1.12694) skewX(-6.001deg); }
-  9.375% { transform: scaleY(1.09869) skewX(-8.4504deg); }
-  12.5% { transform: scaleY(1.05542) skewX(-10.371deg); }
-  15.625% { transform: scaleY(1.00371) skewX(-11.753deg); }
-  18.75% { transform: scaleY(0.95144) skewX(-12.6503deg); }
-  21.875% { transform: scaleY(0.90656) skewX(-13.143deg); }
-  25% { transform: scaleY(0.8759) skewX(-13.2986deg); }
-  28.125% { transform: scaleY(0.86414) skewX(-13.143deg); }
-  31.25% { transform: scaleY(0.87306) skewX(-12.6503deg); }
-  34.375% { transform: scaleY(0.90131) skewX(-11.753deg); }
-  37.5% { transform: scaleY(0.94458) skewX(-10.371deg); }
-  40.625% { transform: scaleY(0.99629) skewX(-8.4504deg); }
-  43.75% { transform: scaleY(1.04856) skewX(-6.001deg); }
-  46.875% { transform: scaleY(1.09344) skewX(-3.1218deg); }
-  50% { transform: scaleY(1.1241) skewX(0deg); }
-  53.125% { transform: scaleY(1.13586) skewX(3.1218deg); }
-  56.25% { transform: scaleY(1.12694) skewX(6.001deg); }
-  59.375% { transform: scaleY(1.09869) skewX(8.4504deg); }
-  62.5% { transform: scaleY(1.05542) skewX(10.371deg); }
-  65.625% { transform: scaleY(1.00371) skewX(11.753deg); }
-  68.75% { transform: scaleY(0.95144) skewX(12.6503deg); }
-  71.875% { transform: scaleY(0.90656) skewX(13.143deg); }
-  75% { transform: scaleY(0.8759) skewX(13.2986deg); }
-  78.125% { transform: scaleY(0.86414) skewX(13.143deg); }
-  81.25% { transform: scaleY(0.87306) skewX(12.6503deg); }
-  84.375% { transform: scaleY(0.90131) skewX(11.753deg); }
-  87.5% { transform: scaleY(0.94458) skewX(10.371deg); }
-  90.625% { transform: scaleY(0.99629) skewX(8.4504deg); }
-  93.75% { transform: scaleY(1.04856) skewX(6.001deg); }
-  96.875% { transform: scaleY(1.09344) skewX(3.1218deg); }
-  100% { transform: scaleY(1.1241) skewX(0deg); }
+  0% { transform: translateX(0%) scaleY(1.05); }
+  3.125% { transform: translateX(1.1705%) scaleY(1.04619); }
+  6.25% { transform: translateX(2.2961%) scaleY(1.03536); }
+  9.375% { transform: translateX(3.3334%) scaleY(1.01913); }
+  12.5% { transform: translateX(4.2426%) scaleY(1); }
+  15.625% { transform: translateX(4.9888%) scaleY(0.98087); }
+  18.75% { transform: translateX(5.5433%) scaleY(0.96464); }
+  21.875% { transform: translateX(5.8847%) scaleY(0.95381); }
+  25% { transform: translateX(6%) scaleY(0.95); }
+  28.125% { transform: translateX(5.8847%) scaleY(0.95381); }
+  31.25% { transform: translateX(5.5433%) scaleY(0.96464); }
+  34.375% { transform: translateX(4.9888%) scaleY(0.98087); }
+  37.5% { transform: translateX(4.2426%) scaleY(1); }
+  40.625% { transform: translateX(3.3334%) scaleY(1.01913); }
+  43.75% { transform: translateX(2.2961%) scaleY(1.03536); }
+  46.875% { transform: translateX(1.1705%) scaleY(1.04619); }
+  50% { transform: translateX(0%) scaleY(1.05); }
+  53.125% { transform: translateX(-1.1705%) scaleY(1.04619); }
+  56.25% { transform: translateX(-2.2961%) scaleY(1.03536); }
+  59.375% { transform: translateX(-3.3334%) scaleY(1.01913); }
+  62.5% { transform: translateX(-4.2426%) scaleY(1); }
+  65.625% { transform: translateX(-4.9888%) scaleY(0.98087); }
+  68.75% { transform: translateX(-5.5433%) scaleY(0.96464); }
+  71.875% { transform: translateX(-5.8847%) scaleY(0.95381); }
+  75% { transform: translateX(-6%) scaleY(0.95); }
+  78.125% { transform: translateX(-5.8847%) scaleY(0.95381); }
+  81.25% { transform: translateX(-5.5433%) scaleY(0.96464); }
+  84.375% { transform: translateX(-4.9888%) scaleY(0.98087); }
+  87.5% { transform: translateX(-4.2426%) scaleY(1); }
+  90.625% { transform: translateX(-3.3334%) scaleY(1.01913); }
+  93.75% { transform: translateX(-2.2961%) scaleY(1.03536); }
+  96.875% { transform: translateX(-1.1705%) scaleY(1.04619); }
+  100% { transform: translateX(0%) scaleY(1.05); }
 }
 
 @keyframes qp-swell-cyan {
-  0% { transform: scaleY(0.79361) skewX(0deg); }
-  3.125% { transform: scaleY(0.79232) skewX(6.475deg); }
-  6.25% { transform: scaleY(0.82264) skewX(12.3391deg); }
-  9.375% { transform: scaleY(0.87996) skewX(17.1793deg); }
-  12.5% { transform: scaleY(0.95556) skewX(20.8486deg); }
-  15.625% { transform: scaleY(1.03792) skewX(23.4101deg); }
-  18.75% { transform: scaleY(1.11451) skewX(25.0354deg); }
-  21.875% { transform: scaleY(1.17367) skewX(25.9149deg); }
-  25% { transform: scaleY(1.20639) skewX(26.1906deg); }
-  28.125% { transform: scaleY(1.20768) skewX(25.9149deg); }
-  31.25% { transform: scaleY(1.17736) skewX(25.0354deg); }
-  34.375% { transform: scaleY(1.12004) skewX(23.4101deg); }
-  37.5% { transform: scaleY(1.04444) skewX(20.8486deg); }
-  40.625% { transform: scaleY(0.96208) skewX(17.1793deg); }
-  43.75% { transform: scaleY(0.88549) skewX(12.3391deg); }
-  46.875% { transform: scaleY(0.82633) skewX(6.475deg); }
-  50% { transform: scaleY(0.79361) skewX(0deg); }
-  53.125% { transform: scaleY(0.79232) skewX(-6.475deg); }
-  56.25% { transform: scaleY(0.82264) skewX(-12.3391deg); }
-  59.375% { transform: scaleY(0.87996) skewX(-17.1793deg); }
-  62.5% { transform: scaleY(0.95556) skewX(-20.8486deg); }
-  65.625% { transform: scaleY(1.03792) skewX(-23.4101deg); }
-  68.75% { transform: scaleY(1.11451) skewX(-25.0354deg); }
-  71.875% { transform: scaleY(1.17367) skewX(-25.9149deg); }
-  75% { transform: scaleY(1.20639) skewX(-26.1906deg); }
-  78.125% { transform: scaleY(1.20768) skewX(-25.9149deg); }
-  81.25% { transform: scaleY(1.17736) skewX(-25.0354deg); }
-  84.375% { transform: scaleY(1.12004) skewX(-23.4101deg); }
-  87.5% { transform: scaleY(1.04444) skewX(-20.8486deg); }
-  90.625% { transform: scaleY(0.96208) skewX(-17.1793deg); }
-  93.75% { transform: scaleY(0.88549) skewX(-12.3391deg); }
-  96.875% { transform: scaleY(0.82633) skewX(-6.475deg); }
-  100% { transform: scaleY(0.79361) skewX(0deg); }
+  0% { transform: translateX(0%) scaleY(1.05); }
+  3.125% { transform: translateX(1.5022%) scaleY(1.04619); }
+  6.25% { transform: translateX(2.9467%) scaleY(1.03536); }
+  9.375% { transform: translateX(4.2779%) scaleY(1.01913); }
+  12.5% { transform: translateX(5.4447%) scaleY(1); }
+  15.625% { transform: translateX(6.4023%) scaleY(0.98087); }
+  18.75% { transform: translateX(7.1139%) scaleY(0.96464); }
+  21.875% { transform: translateX(7.552%) scaleY(0.95381); }
+  25% { transform: translateX(7.7%) scaleY(0.95); }
+  28.125% { transform: translateX(7.552%) scaleY(0.95381); }
+  31.25% { transform: translateX(7.1139%) scaleY(0.96464); }
+  34.375% { transform: translateX(6.4023%) scaleY(0.98087); }
+  37.5% { transform: translateX(5.4447%) scaleY(1); }
+  40.625% { transform: translateX(4.2779%) scaleY(1.01913); }
+  43.75% { transform: translateX(2.9467%) scaleY(1.03536); }
+  46.875% { transform: translateX(1.5022%) scaleY(1.04619); }
+  50% { transform: translateX(0%) scaleY(1.05); }
+  53.125% { transform: translateX(-1.5022%) scaleY(1.04619); }
+  56.25% { transform: translateX(-2.9467%) scaleY(1.03536); }
+  59.375% { transform: translateX(-4.2779%) scaleY(1.01913); }
+  62.5% { transform: translateX(-5.4447%) scaleY(1); }
+  65.625% { transform: translateX(-6.4023%) scaleY(0.98087); }
+  68.75% { transform: translateX(-7.1139%) scaleY(0.96464); }
+  71.875% { transform: translateX(-7.552%) scaleY(0.95381); }
+  75% { transform: translateX(-7.7%) scaleY(0.95); }
+  78.125% { transform: translateX(-7.552%) scaleY(0.95381); }
+  81.25% { transform: translateX(-7.1139%) scaleY(0.96464); }
+  84.375% { transform: translateX(-6.4023%) scaleY(0.98087); }
+  87.5% { transform: translateX(-5.4447%) scaleY(1); }
+  90.625% { transform: translateX(-4.2779%) scaleY(1.01913); }
+  93.75% { transform: translateX(-2.9467%) scaleY(1.03536); }
+  96.875% { transform: translateX(-1.5022%) scaleY(1.04619); }
+  100% { transform: translateX(0%) scaleY(1.05); }
 }
 
 /* Draw the dots as short round strokes. Avoid a pattern-filled rectangle in WebKit.
