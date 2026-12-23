@@ -1,0 +1,15 @@
+/* CAU QP Lab · _styles/qp-home-only.css
+   The template adds data-big only to the homepage.
+   Preserve its animation, including its reduced-motion fallback. */
+header.background:not([data-big]) a.home .logo {
+  transition: none;
+  background: center / contain no-repeat url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNTAgNTAiPjxyZWN0IHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgcng9IjEyIiBmaWxsPSIjMTU0ZWFjIi8+PGcgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNiI+PHBhdGggZD0iTTcgMzRDMjAgMzQgMTcgMTIgMjYgMTJTMzIgMzQgNDQgMzQiIHN0cm9rZT0iI2ZmZiIvPjxwYXRoIGQ9Ik03IDM0QzE3IDM0IDE2IDIyIDIzIDIyUzMwIDM0IDQzIDM0IiBzdHJva2U9IiM4M2Q5ZmEiLz48L2c+PGNpcmNsZSByPSIzIiBjeD0iMzgiIGN5PSIxMiIgZmlsbD0iIzk1ZTZmYSIvPjwvc3ZnPg==");
+}
+
+header.background:not([data-big]) a.home .logo::before,
+header.background:not([data-big]) a.home .logo::after {
+  content: none;
+  display: none;
+  animation: none;
+  will-change: auto;
+}
