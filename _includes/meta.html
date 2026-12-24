@@ -37,6 +37,14 @@
 {% assign jpg = "images/icon.jpg" | file_exists %}
 {% assign icon = png | default: jpg | absolute_url | append: qp_image_version %}
 
+{% comment %}Use a separate browser icon without changing the social card or publisher logo.{% endcomment %}
+{% assign qp_favicon = "images/qp-favicon.png" | file_exists %}
+{% if qp_favicon and qp_favicon != "" %}
+  {% assign qp_favicon = qp_favicon | absolute_url %}
+{% else %}
+  {% assign qp_favicon = icon %}
+{% endif %}
+
 {% assign jpg = "images/share.jpg" | file_exists %}
 {% assign png = "images/share.png" | file_exists %}
 {% assign share = jpg | default: png | absolute_url | append: qp_image_version %}
@@ -50,8 +58,8 @@
 
 <title>{{ fulltitle }}</title>
 
-<link rel="icon" href="{{ icon }}">
-<link rel="apple-touch-icon" href="{{ icon }}">
+<link rel="icon" href="{{ qp_favicon }}">
+<link rel="apple-touch-icon" href="{{ qp_favicon }}">
 
 <meta name="title" content="{{ title }}">
 <meta name="description" content="{{ description }}">
