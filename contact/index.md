@@ -23,9 +23,6 @@ Minju Hong, Ph.D.
 **Email**  
 [minjuh1215@cau.ac.kr](mailto:minjuh1215@cau.ac.kr)
 
-**Phone**  
-+82-2-820-5159
-
 **Office**  
 Room 401, Building 305  
 Chung-Ang University
